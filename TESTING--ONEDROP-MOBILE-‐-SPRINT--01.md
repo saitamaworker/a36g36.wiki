@@ -1,5 +1,5 @@
 
-                                                     #**ONEDROP MOBILE ‐ TESTING SPRINT 01**
+                                                     # **ONEDROP MOBILE ‐ TESTING SPRINT 01**
 
  Planificar, al menos, 3 (tres) casos de prueba para la app a desarrollar en el proyecto.
 
