@@ -1,13 +1,11 @@
 
-                                                     # **ONEDROP MOBILE ‐ TESTING SPRINT 01**
-
- Planificar, al menos, 3 (tres) casos de prueba para la app a desarrollar en el proyecto.
+En el corriente Sprint debe el grupo OneDrop Mobile debe planificar, al menos, 3 (tres) casos de prueba para la app a desarrollar en el proyecto.
 
 ## ****DOCUMENTACION TESTING****
 
 ***
 
-****Norma ISO/IEC/IEEE 29119****, la cual define que para cada caso de prueba debe haber:
+****Norma a tener en cuenta - ISO/IEC/IEEE 29119****, la cual define que para cada caso de prueba debe haber:
 
 •	Un identificador único.
 
